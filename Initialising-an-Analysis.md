@@ -14,7 +14,7 @@ the bare minimum that is needed start the function is
 
 	result = analyse_Spectrogram(spectrogram, 'pca');
 
-which will call the analysis with the default parameter settings. If you would like to change the parameter values then they need to be changed as described in [http://code.google.com/p/stdetect/wiki/AlgorithmParameters?ts=1288102019&updated=AlgorithmParameters AlgorithmParameters] and then passed to the function, such as
+which will call the analysis with the default parameter settings. If you would like to change the parameter values then they need to be changed as described in [[Algorithm Parameters|Algorithm Parameters]] and then passed to the function, such as
 
 	result = analyse_Spectrogram(spectrogram, 'pca', [], p);
 
