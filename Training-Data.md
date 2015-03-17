@@ -1,0 +1,3 @@
+## Training Data
+
+The quality of the training data will ultimately dictate the performance of the algorithm. During development a number of 0 dB spectrograms were used to train the system and these are included in the '.\examples' directory within the toolbox. To change the training data used by the system edit lines 42-44 of the file '.\line_detection\pca\train_PCA_filters.m' and lines 25-28 of '.\line_detection\pca\classifier\train_Gauss.m' to point to the correct training data. As with any supervised learning problem, ground truth data is needed to identify the classes that will be used for training (examples of ground truth data used in STDetect are located in './examples/templates').
