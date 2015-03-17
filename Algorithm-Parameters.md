@@ -6,7 +6,7 @@ and passing the object to the `analyse_Spectrogram` function when initialising t
 
 The amount of force that pushes the snake along is controlled by the parameter WalkRate and can be changed using the following command
 
-   p = set(p, 'WalkRate', value);
+    p = set(p, 'WalkRate', value);
 
 where value is a real number between 0 and 1, the default value is 0.41.
 
