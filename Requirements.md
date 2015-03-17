@@ -18,21 +18,32 @@ Microsoft Visual C++ 2008 Express Edition
 
   1.	Download and install Microsoft Visual C++ 2008 Express Edition from http://www.microsoft.com/express/vc/.
   2.	Download and install the Microsoft Windows SDK from http://msdn.microsoft.com/en-us/windows/bb980924.aspx.
-  3.	Place the following files in C:\Program Files\MATLAB\2009a\bin\win64\mexopts\
-     .\setup\64-bit \msvc90freeengmatopts.bat
-     .\setup\64-bit \msvc90freematopts.bat
-     .\setup\64-bit \msvc90freematopts.stp.
-  4.	Replace the following files in  C:\Program Files\Microsoft Visual Studio 9.0\VC\bin\
-     .\setup\64-bit\vcvars32.bat
-     .\setup\64-bit \vcvarsx86_amd64.bat
-     .\setup\64-bit\vcvars64.bat
+  3.	Place the following files in `C:\Program Files\MATLAB\2009a\bin\win64\mexopts\`
+
+     `.\setup\64-bit \msvc90freeengmatopts.bat`
+
+     `.\setup\64-bit \msvc90freematopts.bat`
+
+     `.\setup\64-bit \msvc90freematopts.stp`.
+
+  4.	Replace the following files in  `C:\Program Files\Microsoft Visual Studio 9.0\VC\bin\`
+
+     `.\setup\64-bit\vcvars32.bat`
+
+     `.\setup\64-bit \vcvarsx86_amd64.bat`
+
+     `.\setup\64-bit\vcvars64.bat`
+
   5.	Start Matlab and enter the following environment variables at the command prompt:
-     setenv('MSSdk','C:\Program Files\Microsoft SDKs\Windows\v6.1')
-     setenv('VS90COMNTOOLS','C:\Program Files\Microsoft Visual Studio 9.0\Common7\Tools')
-  6.	Type 'mex –setup'.
+
+     `setenv('MSSdk','C:\Program Files\Microsoft SDKs\Windows\v6.1')`
+
+     `setenv('VS90COMNTOOLS','C:\Program Files\Microsoft Visual Studio 9.0\Common7\Tools')`
+
+  6.	Type `mex –setup`.
   7.	When prompted “Would you like mex to locate installed compilers “y/n” enter “y”.
   8.	You will be presented with a numbered list containing the compilers located. Enter the number corresponding to “Microsoft Visual C++ 2008 Express Edition”.
   9.	You will then be asked to verify your choices, enter “y”. 
 Additional information can be found at www.mathworks.com/matlabcentral/fileexchange/22689. 
 
-For the remainder of this user guide it is assumed that the current Matlab directory is set to “.\system\” and that the paths have been initialised by entering 'setpaths' at the command prompt.
+For the remainder of this user guide it is assumed that the current Matlab directory is set to `.\system\` and that the paths have been initialised by entering `setpaths` at the command prompt.
