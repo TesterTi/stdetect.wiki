@@ -1,5 +1,3 @@
-## Spectrogram File Structure
-
 The load_Spectrogram function reads the data from a binary spectrogram file. The file should have the following structure:
 
 || *Data* || *Data Format* ||
