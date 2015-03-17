@@ -1,4 +1,4 @@
-An up-to-date list of papers which describe this algorithm, along with my doctoral thesis, can be accessed [https://sites.google.com/site/tomalampert/publications here] and are listed below.
+An up-to-date list of papers which describe this algorithm, along with my doctoral thesis, can be accessed [here](https://sites.google.com/site/tomalampert/publications) and are listed below.
 
 
 ## Journal
