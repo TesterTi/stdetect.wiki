@@ -13,4 +13,4 @@ Sinusoidal Track detection
     spectrogram = load_Spectrogram('./examples/ip_test_data_P1_S20_5_7_9.dat', 1);
     result_sin = analyse_Spectrogram(spectrogram, 'pca');
 
-Matlab figures are included in the './examples' directory of what the output should look like.
+Matlab figures are included in the `./examples` directory of what the output should look like.
