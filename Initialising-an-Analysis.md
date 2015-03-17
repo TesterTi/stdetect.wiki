@@ -24,4 +24,4 @@ To perform the detection on a small time frame of the spectrogram use:
 
 where start is the position (in pixels) at which to start the spectrogram analysis and end is the position to end the analysis.
 
-The output of analyse_Spectrogram, result, is a binary matrix the size of the input spectrogram which contains 1s at points of detection and 0s otherwise. The graphical user interface outputs the time and the type of source detected to the user (the graphical display can be turned on or off using the 'gui' variable in analyse_Spectrogram.m.
+The output of analyse_Spectrogram, result, is a binary matrix the size of the input spectrogram which contains 1s at points of detection and 0s otherwise. The graphical user interface outputs the time and the type of source detected to the user (the graphical display can be turned on or off using the `gui` variable in `analyse_Spectrogram.m`.
