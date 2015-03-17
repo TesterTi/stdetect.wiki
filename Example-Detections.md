@@ -1,5 +1,3 @@
-##Example Detections
-
 A number of example spectrograms are included which will allow you to start an analysis and extract some results. To perform these analyses enter the following:
 
 Vertical and Oblique track detection
