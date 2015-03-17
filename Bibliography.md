@@ -5,7 +5,7 @@ An up-to-date list of papers which describe this algorithm, along with my doctor
 
  * T. Lampert and S. O'Keefe, `On the Detection of Tracks in Spectrogram Images', Pattern Recognition 46 (5): 1396–1408, 2013. ([link](http://dx.doi.org/10.1016/j.patcog.2012.11.009), [pdf](http://hal.archives-ouvertes.fr/docs/00/64/49/37/PDF/LampertXX.pdf)) 
  * T. Lampert and S. O'Keefe, `A Detailed Investigation into Low-Level Feature Detection in Spectrogram Images', Pattern Recognition 44 (9): 2076–2092, 2011. ([link](http://dx.doi.org/10.1016/j.patcog.2011.02.014), [pdf](http://www.cs.york.ac.uk/arch/publications/byyear/2011/file.2011-05-13.5775958858)) 
- * T. Lampert and S. O'Keefe, `An Active Contour Algorithm for Spectrogram Track Detection', Pattern Recognition Letters 31 (10): 1201-1206, 2010. ([link](http://dx.doi.org/10.1016/j.patrec.2009.09.021), [link](http://www.cs.york.ac.uk/arch/publications/byyear/2009/Lampert10ActiveContourSpectrogramTrackDetection.pdf)) 
+ * T. Lampert and S. O'Keefe, `An Active Contour Algorithm for Spectrogram Track Detection', Pattern Recognition Letters 31 (10): 1201-1206, 2010. ([link](http://dx.doi.org/10.1016/j.patrec.2009.09.021), [pdf](http://www.cs.york.ac.uk/arch/publications/byyear/2009/Lampert10ActiveContourSpectrogramTrackDetection.pdf)) 
  * T. Lampert and S. O'Keefe, `A Survey of Spectrogram Track Detection Algorithms', Applied Acoustics 71 (2): 87-100, 2010. ([link](http://dx.doi.org/10.1016/j.apacoust.2009.08.007), [pdf](http://www.cs.york.ac.uk/arch/publications/byyear/2009/lampert10survey.pdf)) 
 
 
