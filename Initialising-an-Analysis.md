@@ -1,5 +1,3 @@
-## Initialising Analysis
-
 Once the parameters and the training data described previously have been set the spectrogram analysis can be started. To do this, first ensure that the mex files have been compiled on your system, to do this, change the current directory to the root directory of the toolbox and enter `make`; that the path structure is in Matlab's current directory listing by entering `setpaths`; and that the textfile 'path.txt' contains the path to the directory in which the data set is stored (used for training).
 
 Next ensure that a spectrogram is loaded by entering
