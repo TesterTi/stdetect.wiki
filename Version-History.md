@@ -1,5 +1,3 @@
-## Version History
-
 Below is a list of the version numbers and changes contained within them (previous versions were hosted on Google Code but due to the changeover to GitHub only versions since 1.04 are hosted):
 
 - v1.04 - Documentation update (no code updated)
