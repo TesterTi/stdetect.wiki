@@ -2,7 +2,7 @@ The parameters which control the detection process are stored in a class called 
 	
      p = snake_param;
 
-and passing the object to the `analyse_Spectrogram` function when initialising the analysis ([http://code.google.com/p/stdetect/wiki/InitialisingAnalysis InitialisingAnalysis]). The following describes changing parameters relevant to the detection process. To change the default values edit the file './snake_param/snake_param.m'.
+and passing the object to the `analyse_Spectrogram` function when initialising the analysis ([[Initialising an Analysis|Initialising an Analysis]]). The following describes changing parameters relevant to the detection process. To change the default values edit the file './snake_param/snake_param.m'.
 
 The amount of force that pushes the snake along is controlled by the parameter WalkRate and can be changed using the following command
 
